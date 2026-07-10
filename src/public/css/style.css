@@ -1,0 +1,55 @@
+body{
+    background:#eef2f7;
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+}
+
+.card{
+    border-radius:20px;
+}
+
+.card-header{
+    padding:20px 30px;
+}
+
+.table thead th{
+    background:#f8f9fa;
+    color:#495057;
+    border-bottom:2px solid #dee2e6;
+    font-weight:600;
+    text-transform:uppercase;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.table tbody tr{
+    transition:.25s;
+}
+
+.table tbody tr:hover{
+    background:#f1f6ff;
+}
+
+.table td{
+    padding: 10px;
+}
+
+.badge{
+    font-size:13px;
+    padding:8px 12px;
+}
+
+.btn.rounded-circle{
+    width:38px;
+    height:38px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.btn{
+    transition:.2s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}

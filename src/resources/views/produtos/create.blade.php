@@ -40,27 +40,27 @@
                         @csrf
                         <div class="mb-3">
                             <label class="form-label"> Código </label>
-                            <input type="text" name="codigo" class="form-control" maxlength="30" placeholder="Código do produto" value="{{ old('codigo') }}">
+                            <input type="text" name="codigo" class="form-control" maxlength="5" value="{{ old('codigo') }}">
                         </div>
 
                         <div class="mb-3"> 
                             <label class="form-label"> Nome </label> 
-                            <input type="text" name="nome" class="form-control" maxlength="100" placeholder="Nome do produto" value="{{ old('nome') }}">
+                            <input type="text" name="nome" class="form-control" maxlength="100" value="{{ old('nome') }}">
                         </div>
 
                         <div class="mb-3">
                             <label class="form-label"> Descrição </label>
-                            <input type="text" name="descricao" class="form-control" maxlength="60" placeholder="Descrição do produto" value="{{ old('descricao') }}">
+                            <input type="text" name="descricao" class="form-control" maxlength="60" value="{{ old('descricao') }}">
                         </div>
 
                         <div class="row"> 
                             <div class="col-md-6 mb-3"> 
                                 <label class="form-label"> Valor </label>
-                                <input type="text" name="valor" id="valor" class="form-control" placeholder="R$ 0,00" value="{{ old('valor') }}">
+                                <input type="text" name="valor" id="valor" class="form-control" value="{{ old('valor') }}">
                             </div> 
                             <div class="col-md-6 mb-3"> 
                                 <label class="form-label"> Quantidade </label> 
-                                <input type="text" name="quantidade" id="quantidade" class="form-control" placeholder="Quantidade" value="{{ old('quantidade') }}"> 
+                                <input type="text" name="quantidade" id="quantidade" class="form-control" value="{{ old('quantidade') }}"> 
                             </div> 
                         </div>
 
